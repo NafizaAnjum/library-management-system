@@ -78,7 +78,7 @@ public class BookingPage extends JFrame {
     }
 
     private void loadBookings() {
-        try (Connection conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/librarydb", "root", "NAFIZA1234anjum")) {
+        try (Connection conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/librarydb", "root", "pass")) {
             String query = "SELECT b.studentid, b.bookid, bk.bookname, b.booking_time, b.expiration_time FROM booking b JOIN book bk ON b.bookid = bk.bookid";
             try (PreparedStatement pstmt = conn.prepareStatement(query); ResultSet rs = pstmt.executeQuery()) {
                 SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");

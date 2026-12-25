@@ -29,7 +29,7 @@ import java.util.Date;
     
        private void Connect() {
         try {
-            con = DriverManager.getConnection("jdbc:mysql://localhost:3306/librarydb", "root", "NAFIZA1234anjum"); // Update with correct credentials
+            con = DriverManager.getConnection("jdbc:mysql://localhost:3306/librarydb", "root", "pass"); // Update with correct credentials
         } catch (SQLException ex) {
             Logger.getLogger(BorrowJFrame.class.getName()).log(Level.SEVERE, null, ex);
         }

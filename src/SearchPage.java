@@ -77,7 +77,7 @@ public class SearchPage extends JFrame {
                      "FROM book LEFT JOIN borrow ON book.bookid = borrow.bid " +
                      "WHERE (bookid LIKE ? OR bookname LIKE ? OR author LIKE ? OR publisher LIKE ?)";
 
-        try (Connection conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/librarydb", "root", "NAFIZA1234anjum");
+        try (Connection conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/librarydb", "root", "pass");
              PreparedStatement stmt = conn.prepareStatement(sql)) {
 
             for (int i = 1; i <= 4; i++) {

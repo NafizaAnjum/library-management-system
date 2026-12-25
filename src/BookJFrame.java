@@ -17,7 +17,7 @@ public class BookJFrame extends javax.swing.JFrame {
     public void Connect() {
     try {
         Class.forName("com.mysql.cj.jdbc.Driver");
-        con = DriverManager.getConnection("jdbc:mysql://localhost/librarydb", "root", "NAFIZA1234anjum");
+        con = DriverManager.getConnection("jdbc:mysql://localhost/librarydb", "root", "pass");
     } catch (ClassNotFoundException ex) {
         Logger.getLogger(BookJFrame.class.getName()).log(Level.SEVERE, null, ex);
     } catch (SQLException ex) {
